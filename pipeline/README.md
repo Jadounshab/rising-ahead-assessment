@@ -18,12 +18,6 @@ Run all commands below from the repository root.
 ```bash
 docker compose up -d
 
-# optional: regenerate derived source files
-python3 pipeline/scripts/generate_fraud_labels_csv.py
-python3 pipeline/scripts/create_dev_transactions_sample.py
-python3 pipeline/scripts/create_dev_fraud_labels_sample.py
-python3 pipeline/scripts/create_quick_dev_sources.py
-
 pip install -e connectors
 pip install -e pipeline
 

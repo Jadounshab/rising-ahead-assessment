@@ -11,8 +11,6 @@ Run all commands below from the repository root.
 
 ```bash
 docker compose up -d
-python3 pipeline/scripts/generate_fraud_labels_csv.py
-python3 pipeline/scripts/create_quick_dev_sources.py
 pip install -e connectors
 pip install -e pipeline
 pytest pipeline/tests -q
@@ -21,6 +19,8 @@ dagster dev -m pipeline -p 3000
 ```
 
 Open Dagster at `http://127.0.0.1:3000` and materialize assets.
+
+Inputs are CSV files under `archive/` referenced from `pipeline/configs/client_a.yaml` (no extra generation step).
 
 ## Note on data size
 
