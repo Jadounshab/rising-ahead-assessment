@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "connectors"
+version = "0.1.0"
+description = "Reusable Oracle and Postgres connectors"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "sqlalchemy>=2.0",
+  "pandas>=2.2",
+  "psycopg2-binary>=2.9",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]

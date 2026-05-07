@@ -1,0 +1,17 @@
+postgres:
+  connection_string: postgresql+psycopg2://postgres:postgres@127.0.0.1:5432/postgres
+
+sources:
+  enabled_queries:
+    - query_users
+    - query_cards
+    - query_transactions
+    - query_fraud_labels
+  query_files:
+    query_users: ./archive/users_data.csv
+    query_cards: ./archive/cards_data.csv
+    query_transactions: ./archive/transactions_data_quick.csv
+    query_fraud_labels: ./archive/fraud_labels_quick.csv
+
+orchestration:
+  daily_cron: "0 2 * * *"
